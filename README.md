@@ -37,12 +37,3 @@ starter skeletons for motor/PWM/button/ultrasonic primitives.
 Student-written: XY navigation and coordinate clamp, encoder-count
 distance targets, proportional heading correction, obstacle-avoidance
 logic, and the filled-in primitive implementations.
-
-## Limitations
-
-- No photos or video retained from the lab build; a recorded run will
-  be added after finals.
-- No measured position accuracy or speed results were recorded, so
-  none are claimed here.
-- Final-project `main()` runs XY navigation; the reactive-navigation
-  routine is included but not called from final main.
